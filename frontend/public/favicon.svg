@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#455f88"/>
+  <!-- Architectural isometric stacked forge prism -->
+  <!-- Base plane: raw intent -->
+  <polygon points="32,48 14,38 32,28 50,38" fill="#fcf9f8" fill-opacity="0.28"/>
+  <!-- Middle faceted anvil / refinement layer -->
+  <polygon points="32,40 14,30 32,20 50,30" fill="#39537c" stroke="#fcf9f8" stroke-opacity="0.65" stroke-width="1.2"/>
+  <!-- Left structural bevel -->
+  <polygon points="14,30 32,40 32,48 14,38" fill="#2c4264" fill-opacity="0.85"/>
+  <!-- Right structural bevel -->
+  <polygon points="50,30 32,40 32,48 50,38" fill="#fcf9f8" fill-opacity="0.16"/>
+  <!-- Top precision plane: engineered prompt -->
+  <polygon points="32,32 16,23 32,14 48,23" fill="#fcf9f8"/>
+  <!-- Crisp geometric cut symbolizing refinement -->
+  <polyline points="24,23 32,27.5 40,23" stroke="#455f88" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <line x1="32" y1="14" x2="32" y2="20" stroke="#455f88" stroke-width="1.6" stroke-linecap="square"/>
+</svg>
