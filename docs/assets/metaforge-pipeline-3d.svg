@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <defs>
+    <pattern id="dark-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.06"/>
+    </pattern>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .flow-line {
+          stroke-dasharray: 8 8;
+          animation: flowDash 2.2s linear infinite;
+        }
+      }
+      @keyframes flowDash {
+        to { stroke-dashoffset: -32; }
+      }
+    </style>
+  </defs>
+
+  <!-- Dark architectural surface matching HowItWorks section -->
+  <rect width="1200" height="320" rx="18" fill="#0e0e0e"/>
+  <rect width="1200" height="320" rx="18" fill="url(#dark-grid)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.25" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5"/>
+
+  <text x="48" y="46" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.4" fill="#90a8cc">3D ISOMETRIC PIPELINE ARCHITECTURE</text>
+  <text x="1152" y="46" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#ffffff" fill-opacity="0.45">POOLED HTTPX · BOUNDED RETRIES</text>
+
+  <!-- Connecting flow rail -->
+  <line x1="120" y1="168" x2="1080" y2="168" stroke="#455f88" stroke-width="2.5" class="flow-line"/>
+
+  <!-- 6 Isometric Stage Blocks -->
+  <!-- Stage 01 -->
+  <g transform="translate(56, 108)">
+    <polygon points="64,0 128,28 64,56 0,28" fill="#232c3b" stroke="#455f88" stroke-width="1.2"/>
+    <polygon points="0,28 64,56 64,120 0,92" fill="#171d27" stroke="#ffffff" stroke-opacity="0.1"/>
+    <polygon points="128,28 64,56 64,120 128,92" fill="#1d2532" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="64" y="33" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#9db6da">01</text>
+    <text x="64" y="148" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#fcf9f8">Classify</text>
+    <text x="64" y="166" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#ffffff" fill-opacity="0.55">Intent &amp; Role</text>
+  </g>
+
+  <!-- Stage 02 -->
+  <g transform="translate(242, 108)">
+    <polygon points="64,0 128,28 64,56 0,28" fill="#2a384d" stroke="#5b78a4" stroke-width="1.2"/>
+    <polygon points="0,28 64,56 64,120 0,92" fill="#1a2433" stroke="#ffffff" stroke-opacity="0.1"/>
+    <polygon points="128,28 64,56 64,120 128,92" fill="#222e40" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="64" y="33" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#b4c8e6">02</text>
+    <text x="64" y="148" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#fcf9f8">Select</text>
+    <text x="64" y="166" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#ffffff" fill-opacity="0.55">9 Strategies</text>
+  </g>
+
+  <!-- Stage 03 -->
+  <g transform="translate(428, 108)">
+    <polygon points="64,0 128,28 64,56 0,28" fill="#39537c" stroke="#85a2ce" stroke-width="1.4"/>
+    <polygon points="0,28 64,56 64,120 0,92" fill="#223450" stroke="#ffffff" stroke-opacity="0.12"/>
+    <polygon points="128,28 64,56 64,120 128,92" fill="#2d4366" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="64" y="33" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#fcf9f8">03</text>
+    <text x="64" y="148" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#fcf9f8">Construct</text>
+    <text x="64" y="166" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#ffffff" fill-opacity="0.55">XML Guardrails</text>
+  </g>
+
+  <!-- Stage 04 -->
+  <g transform="translate(614, 108)">
+    <polygon points="64,0 128,28 64,56 0,28" fill="#455f88" stroke="#fcf9f8" stroke-opacity="0.55" stroke-width="1.4"/>
+    <polygon points="0,28 64,56 64,120 0,92" fill="#2b3f5e" stroke="#ffffff" stroke-opacity="0.14"/>
+    <polygon points="128,28 64,56 64,120 128,92" fill="#364f75" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="64" y="33" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#fcf9f8">04</text>
+    <text x="64" y="148" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#fcf9f8">Evaluate</text>
+    <text x="64" y="166" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#ffffff" fill-opacity="0.55">6-Criterion Rubric</text>
+  </g>
+
+  <!-- Stage 05 -->
+  <g transform="translate(800, 108)">
+    <polygon points="64,0 128,28 64,56 0,28" fill="#39537c" stroke="#85a2ce" stroke-width="1.2"/>
+    <polygon points="0,28 64,56 64,120 0,92" fill="#223450" stroke="#ffffff" stroke-opacity="0.12"/>
+    <polygon points="128,28 64,56 64,120 128,92" fill="#2d4366" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="64" y="33" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#fcf9f8">05</text>
+    <text x="64" y="148" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#fcf9f8">Refine</text>
+    <text x="64" y="166" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#ffffff" fill-opacity="0.55">If Score &lt; 72</text>
+  </g>
+
+  <!-- Stage 06 -->
+  <g transform="translate(986, 108)">
+    <polygon points="64,0 128,28 64,56 0,28" fill="#fcf9f8" stroke="#455f88" stroke-width="1.8"/>
+    <polygon points="0,28 64,56 64,120 0,92" fill="#c7d0dd" stroke="#455f88" stroke-opacity="0.3"/>
+    <polygon points="128,28 64,56 64,120 128,92" fill="#e1e6ee" stroke="#455f88" stroke-opacity="0.3"/>
+    <text x="64" y="33" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#455f88">06</text>
+    <text x="64" y="148" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#fcf9f8">Deliver</text>
+    <text x="64" y="166" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#ffffff" fill-opacity="0.55">Best Verified Draft</text>
+  </g>
+
+  <!-- Refinement loop arc -->
+  <path d="M 864 102 C 864 72, 678 72, 678 102" stroke="#85a2ce" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+  <text x="771" y="75" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#9db6da">RE-EVALUATE · KEEP HIGHER SCORE</text>
+</svg>
