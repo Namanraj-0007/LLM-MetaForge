@@ -313,8 +313,9 @@ LLM-MetaForge/
 
 ---
 
-## Attribution & License
+## Developer & License
 
+- **Developer:** [Namandip Raj](https://github.com/Namanraj-0007)
 - **Repository:** [Namanraj-0007/LLM-MetaForge](https://github.com/Namanraj-0007/LLM-MetaForge)
-- **Developed & enhanced by:** **Namandip Raj**
-- **Original open-source foundation:** [BhaveshBhakta/LLM-Based-Meta-Prompt-Optimization-System](https://github.com/BhaveshBhakta/LLM-Based-Meta-Prompt-Optimization-System) (`Apache-2.0`)
+- **License:** Apache-2.0
+- **Project history and upstream attribution:** [PROGRESS.md](PROGRESS.md#rebrand-completed)
